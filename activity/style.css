@@ -1,0 +1,43 @@
+.record-main {
+    padding-top: 152px;
+}
+
+.record-list {
+    list-style: none;
+    padding: 0;
+}
+
+.record-entry {
+    border-top: 1px solid var(--main-yellow);
+    padding: 20px 0;
+}
+
+.record-main a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+.record-entry h2 {
+    font-size: 1.35rem;
+    margin: 4px 0 8px;
+}
+
+.record-period,
+.record-back {
+    font-size: 0.95rem;
+}
+
+.record-article > .record-period {
+    text-align: center;
+}
+
+.record-article h2 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    .record-main {
+        padding-top: 108px;
+    }
+}
