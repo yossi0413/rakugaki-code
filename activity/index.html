@@ -10,7 +10,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="icon" href="../images/らくがきコード.jpg" type="image/jpeg">
     <link rel="stylesheet" href="../style.css">
-    <link rel="stylesheet" href="../activity/style.css">
 </head>
 <body>
     <header class="header">
@@ -22,11 +21,11 @@
             <span></span>
             <span></span>
         </div>
-        <nav class="nav" id="nav-menu">
+        <nav class="nav" id="nav-menu" aria-label="メインメニュー">
             <a href="../index.html">トップ</a>
-            <a href="../concept/">コンセプト</a>
-            <a href="../menchu/">私たちについて</a>
-            <a href="../activity/" aria-current="page">活動記録</a>
+            <a href="../concept/index.html">コンセプト</a>
+            <a href="../menchu/index.html">私たちについて</a>
+            <a href="../activity/index.html" aria-current="page">活動記録</a>
         </nav>
         <div class="header-wave">
             <svg class="header-waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
@@ -42,30 +41,38 @@
             </svg>
         </div>
     </header>
-    <main class="record-main section">
-        <div class="container">
-            <h1 class="section-title">活動記録</h1>
-            <div class="text-block">
-                <p>らくがきコードで試したこと、そこから見えてきたことを、タームごとに振り返ります。日々の活動や個別イベントの記録は<a href="https://www.instagram.com/rakugaki.code/">Instagram</a>に掲載しています。</p>
+    <main class="subpage-main">
+        <section class="concept section">
+            <div class="container">
+                <h1 class="section-title">活動記録</h1>
+                <div class="text-block">
+                    <p>らくがきコードで試したこと、そこから見えてきたことを、タームごとに振り返ります。日々の活動や個別イベントの記録は<a class="activity-link" href="https://www.instagram.com/rakugaki.code/">Instagram</a>に掲載しています。</p>
+                </div>
+
+                <div class="features activity-terms">
+                    <article class="feature-item activity-term-card">
+                        <img src="term-1/first-workshop.jpg" alt="IdeaStoaでのらくがきアプリ開発教室">
+                        <p class="activity-term-period">第1ターム（2026年4月〜6月）</p>
+                        <h2>活動の立ち上げと初めてのイベント</h2>
+                        <a class="btn" href="term-1/index.html" aria-label="第1タームの記録を読む">記録を読む</a>
+                    </article>
+
+                    <article class="feature-item activity-term-card">
+                        <img src="term-2/study.jpg" alt="同じテーブルで作業する勉強会のメンバー">
+                        <p class="activity-term-period">第2ターム（2026年7月〜9月）</p>
+                        <h2>活動の広がりと研究発表</h2>
+                        <a class="btn" href="term-2/index.html" aria-label="第2タームの記録を読む">記録を読む</a>
+                    </article>
+
+                    <article class="feature-item activity-term-card">
+                        <img src="term-3/towel-bears.jpg" alt="ワークショップで参加者がつくったタオルベア">
+                        <p class="activity-term-period">第3ターム（2026年10月〜12月・進行中）</p>
+                        <h2>仲間の輪を広げるための場づくり</h2>
+                        <a class="btn" href="term-3/index.html" aria-label="第3タームの記録を読む">記録を読む</a>
+                    </article>
+                </div>
             </div>
-            <ol class="record-list">
-                <li class="record-entry">
-                    <p class="record-period">第1ターム（2026年4月〜6月）</p>
-                    <h2><a href="term-1/index.html">まずつくって、入口を探す</a></h2>
-                    <p>仲間内でAIツールを試し、調査をもとに初めての体験会をつくりました。</p>
-                </li>
-                <li class="record-entry">
-                    <p class="record-period">第2ターム（2026年7月〜9月）</p>
-                    <h2><a href="term-2/index.html">見せ合うことから、次の制作へ</a></h2>
-                    <p>作品を見せ合い、初回の体験のあとも制作を続けるには何が必要かを考えました。</p>
-                </li>
-                <li class="record-entry">
-                    <p class="record-period">第3ターム（2026年10月〜12月）</p>
-                    <h2><a href="term-3/index.html">活動の外へ、画面の外へ</a></h2>
-                    <p>らくがきホームとNFCタオルベアを通じて、つくった作品を手に取って試せる形にしました。</p>
-                </li>
-            </ol>
-        </div>
+        </section>
     </main>
     <footer class="footer">
         <h2 class="section-title">公式SNS</h2>
