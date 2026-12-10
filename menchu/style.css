@@ -1,9 +1,2 @@
-.subpage-main {
-    padding-top: 120px;
-}
-
-@media (max-width: 768px) {
-    .subpage-main {
-        padding-top: 96px;
-    }
-}
+/* このURLを参照しているページ向け。サイトのスタイルはルートの style.css で管理します。 */
+@import url("../style.css");
